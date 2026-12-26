@@ -71,4 +71,12 @@ fzf --fish | source
 #        set -p PATH /usr/local/texlive/2025/bin/x86_64-linux 
 #    end
 #end
+#These are already in the cachyos-default fish config. Adding here just for reference
+# Replace ls with eza
+#alias ls='eza -al --color=always --group-directories-first --icons=always' # preferred listing
+#alias la='eza -a --color=always --group-directories-first --icons=always'  # all files and dirs
+#alias ll='eza -l --color=always --group-directories-first --icons=always'  # long format
+#alias lt='eza -aT --color=always --group-directories-first --icons=always' # tree listing
+#alias l.="eza -a | grep -e '^\.'"                                     # show only dotfiles
+
 
