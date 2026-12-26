@@ -1,4 +1,6 @@
 -- linking to my other lua options and keymap setups under core directory
+-- to update packages type this in a blank nvim call from terminal
+-- :lua vim.pack.update()
 require 'core.options'
 require 'core.keymaps'
 require 'core.auto-commands'
@@ -16,6 +18,7 @@ local plugin_files = {
     'mason',
     'neo-tree',
     'oil',
+    'vimtex',
 }
 local plugins = {} -- 
 local addons = {} -- defining empty table to plugins source information for vim.pack 
