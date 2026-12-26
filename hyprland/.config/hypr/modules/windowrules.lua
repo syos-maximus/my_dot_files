@@ -86,4 +86,11 @@ hl.window_rule({
     size = {1500, 1080},
 })
 
+hl.window_rule({
+    name    = "hookshot",
+    match   = {class = "io.github.NotRexed.Hookshot"},
+    opacity = "1.0 override 1.0 override 1.0 override",
+    border_size = 0,
+    fullscreen  = true,
+})
 
