@@ -27,6 +27,10 @@
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
+    },
+    "vimtex": {
+      "rev": "daf575db25140aea53506dd4df4bb184d267f509",
+      "src": "https://github.com/lervag/vimtex"
     }
   }
 }
