@@ -32,7 +32,7 @@ hl.bind(mainMod .. " + A",  hl.dsp.exec_cmd("ghostty -e wiremix"))  -- audio int
 -- Rofi power menu (script lives in ~/.local/bin, which you add to
 -- PATH with `set -p PATH ~/.local/bin`)
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("rofi -show power-menu -modi power-menu:rofi-power-menu"))
-
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("bash ~/.config/hypr/scripts/wallpaper-picker.sh"))
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))

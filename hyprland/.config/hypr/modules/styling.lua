@@ -82,4 +82,20 @@ hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1.94, bezier = "
 hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 1.21, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
+-- Cross-fade the hyprpaper layer when it maps/unmaps
+hl.layer_rule({
+    name    = "hyprpaper-fade",
+    match   = { namespace = "hyprpaper" },
+    animation = "fade",
+})
+-- Hide Hyprland's own fallback background so the layer fade doesn't flash the logo
+hl.config({
+    misc = {
+        force_default_wallpaper  = 0,           -- 0/1 = no anime mascot background
+        disable_hyprland_logo    = true,        -- must be true for background_color to apply
+        background_color         = 0xff1a1a1a,  -- your 0x1a1a1a, written 0xAARRGGBB
+        -- optional: also hide the little random splash text
+        disable_splash_rendering = true,
+    },
+})
 
